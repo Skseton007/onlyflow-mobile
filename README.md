@@ -470,6 +470,7 @@ different source before, uninstall that copy first.
 
 | Version | What changed |
 |---|---|
+| **1.6.1** | Clearer texts in the app: the setup guide says exactly where your voice goes, and the hints say "tap Stop". |
 | **1.6.0** | **Much better Bengali and Hindi**, also without the AI: Google's speech service on the phone writes them (Android 13+, can be switched off). Only the languages you chose are used, so English no longer turns into another language. Text is there about a second after Stop. Better Hinglish spelling, grammar, commas and question marks; short texts are finished on the phone, AI cleanup can be switched off; own-photo theme; Close, Stop and Retry buttons; just-copied button; as many AI keys as you like; clearer Recording Mode notes. See [What's new](#whats-new-in-160). |
 | **1.3.0** | Keyboard features: smart Gboard-style suggestions, Bengali and Hindi layouts, themes and accent colours, 3 heights, haptics, one-handed mode, gear quick menu, reorderable top bar, Clipboard (100 items, pinning) and Dictionary shortcuts, Undo / Insert again, automatic punctuation switch, Backup & restore. |
 | **1.2.0** | **OnlyFlow became a keyboard.** The floating logo and the accessibility service were removed, so payment apps no longer complain. New five-step setup guide. Recording Mode starts from the keyboard, with a Pause / Save / Delete notification. |
