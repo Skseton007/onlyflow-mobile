@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "config_version": 19,
-  "latest_version_code": 32,
-  "latest_version_name": "1.6.0",
+  "config_version": 20,
+  "latest_version_code": 33,
+  "latest_version_name": "1.6.1",
   "update_type": "optional",
-  "update_title": "OnlyFlow 1.6.0 is ready",
-  "update_message": "Bengali and Hindi now come out with the right spelling, and the text is there about a second after Stop. For this, Bengali and Hindi speech goes to Google's speech service on your phone (you can switch it off in Settings, Language & voice). Also: better Hinglish and grammar, cleaner settings. Your keys, settings and history stay.",
+  "update_title": "OnlyFlow 1.6.1 is ready",
+  "update_message": "Much better Bengali and Hindi, and your text about a second after Stop. For this, Bengali and Hindi speech goes to Google's speech service on your phone (you can switch it off in Settings, Language & voice). New in 1.6.1: clearer texts about where your voice goes. Your keys, settings and history stay.",
   "update_button": "Update now",
   "later_button": "Later",
-  "download_url": "https://github.com/Skseton007/onlyflow-mobile/releases/tag/v1.6.0",
+  "download_url": "https://github.com/Skseton007/onlyflow-mobile/releases/tag/v1.6.1",
   "logo_url": "",
   "texts": {
     "app_name": "OnlyFlow",
@@ -58,6 +58,6 @@
     "button": "",
     "url": ""
   },
-  "apk_url": "https://github.com/Skseton007/onlyflow-mobile/releases/download/v1.6.0/OnlyFlow-1.6.0.apk",
+  "apk_url": "https://github.com/Skseton007/onlyflow-mobile/releases/download/v1.6.1/OnlyFlow-1.6.1.apk",
   "hold_grow": 0.6
 }
