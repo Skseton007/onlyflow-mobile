@@ -68,7 +68,7 @@ word suggestions, emoji, a clipboard and themes.
 
 ## What's new in 1.6.0
 
-Coming from 1.3.0? This is everything that was added or changed since then.
+Coming from 1.3.0? These are the main things that were added or changed since then.
 
 | New | What it does for you |
 |---|---|
