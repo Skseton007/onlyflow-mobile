@@ -4,6 +4,8 @@
 
 ### Speak. It types. Anywhere.
 
+<a href="https://github.com/Skseton007/onlyflow-mobile/releases/latest/download/OnlyFlow.apk"><img src="media/download.webp" width="520" alt="Download for Android: one tap, 2.2 MB, free, no account" /></a>
+
 **A free Android voice keyboard.** Tap the big mic, speak in your own language, and the whole text appears in any app:
 WhatsApp, Instagram, Gmail, Notes, ChatGPT, anywhere you can type.
 
@@ -12,8 +14,6 @@ WhatsApp, Instagram, Gmail, Notes, ChatGPT, anywhere you can type.
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-**[⬇ Download the latest APK](https://github.com/Skseton007/onlyflow-mobile/releases/latest)**
-
 ### See how it works in 1 minute
 
 <a href="https://cdn.jsdelivr.net/gh/Skseton007/onlyflow-mobile@f793ce4582/media/onlyflow-how-it-works.mp4"><img src="media/preview.webp" width="820" alt="Moving picture: OnlyFlow being set up, speaking into the phone, the clean text, languages, the keyboard and recording notes. Tap it for the full video." /></a>
@@ -21,10 +21,7 @@ WhatsApp, Instagram, Gmail, Notes, ChatGPT, anywhere you can type.
 **[▶ Watch the full video (1 minute, with sound)](https://cdn.jsdelivr.net/gh/Skseton007/onlyflow-mobile@f793ce4582/media/onlyflow-how-it-works.mp4)**<br>
 Download, setup, free key, speaking, languages, keyboard, recordings and safety, all in one video.
 
-<img src="screenshots/home.png" width="200" alt="OnlyFlow home screen" />&nbsp;
-<img src="screenshots/keyboard.png" width="200" alt="The OnlyFlow keyboard with the Tap to speak button" />&nbsp;
-<img src="screenshots/suggestions.png" width="200" alt="Word suggestions while typing" />&nbsp;
-<img src="screenshots/setup-guide.png" width="200" alt="The five-step setup guide" />
+<img src="screenshots/all.webp" width="880" alt="Four screens of OnlyFlow: the home screen, the keyboard with the Tap to speak button, word suggestions, and the five-step setup guide" />
 
 </div>
 
@@ -100,12 +97,13 @@ Coming from 1.3.0? These are the main things that were added or changed since th
 
 ## Download and install
 
-1. Open the **[latest release](https://github.com/Skseton007/onlyflow-mobile/releases/latest)** on your phone.
-2. Under **Assets**, tap **`OnlyFlow-<version>.apk`** to download it.
-3. Open the downloaded file and tap **Install**.
+1. On your phone, tap **[Download for Android](https://github.com/Skseton007/onlyflow-mobile/releases/latest/download/OnlyFlow.apk)**. The newest version downloads at once (2.2 MB).
+2. Open the downloaded file **`OnlyFlow.apk`** and tap **Install**.
    If Android asks, allow **"Install unknown apps"** for your browser or file manager. Android asks this for every app
    that does not come from the Play Store.
-4. Open **OnlyFlow**. The setup guide starts by itself.
+3. Open **OnlyFlow**. The setup guide starts by itself.
+
+All versions, with notes, are on the [Releases page](https://github.com/Skseton007/onlyflow-mobile/releases).
 
 **You need:** Android 8.0 or newer, an internet connection while dictating, and a free AI key.
 
