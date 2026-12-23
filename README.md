@@ -14,6 +14,13 @@ WhatsApp, Instagram, Gmail, Notes, ChatGPT, anywhere you can type.
 
 **[⬇ Download the latest APK](https://github.com/Skseton007/onlyflow-mobile/releases/latest)**
 
+### See how it works in 1 minute
+
+<a href="https://cdn.jsdelivr.net/gh/Skseton007/onlyflow-mobile@f793ce4582/media/onlyflow-how-it-works.mp4"><img src="media/preview.webp" width="820" alt="Moving picture: OnlyFlow being set up, speaking into the phone, the clean text, languages, the keyboard and recording notes. Tap it for the full video." /></a>
+
+**[▶ Watch the full video (1 minute, with sound)](https://cdn.jsdelivr.net/gh/Skseton007/onlyflow-mobile@f793ce4582/media/onlyflow-how-it-works.mp4)**<br>
+Download, setup, free key, speaking, languages, keyboard, recordings and safety, all in one video.
+
 <img src="screenshots/home.png" width="200" alt="OnlyFlow home screen" />&nbsp;
 <img src="screenshots/keyboard.png" width="200" alt="The OnlyFlow keyboard with the Tap to speak button" />&nbsp;
 <img src="screenshots/suggestions.png" width="200" alt="Word suggestions while typing" />&nbsp;
@@ -462,7 +469,7 @@ different source before, uninstall that copy first.
 |---|---|
 | [Releases](https://github.com/Skseton007/onlyflow-mobile/releases) | The OnlyFlow APK for every version. **Download the app here.** |
 | `config.json` | The live settings file the app reads when it opens: texts, links, feature switches and the update notice. It is managed by the OnlyFlow Control Panel, so please **do not edit it by hand**. |
-| `screenshots/` | The pictures in this README. |
+| `screenshots/`, `media/` | The pictures and the video in this README. |
 | `LICENSE` | MIT License. |
 
 ---
