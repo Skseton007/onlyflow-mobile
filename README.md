@@ -83,7 +83,7 @@ always know what is left.
 
 | Step | What you do | Why |
 |---|---|---|
-| **1. Switch on the OnlyFlow keyboard** | Tap **Open keyboard list** and turn on "OnlyFlow". | Android shows the same standard warning for every keyboard you add. OnlyFlow only sends your **voice** to **your own** AI key, never what you type. |
+| **1. Switch on the OnlyFlow keyboard** | Tap **Open keyboard list** and turn on "OnlyFlow". | Android shows the same standard warning for every keyboard you add. OnlyFlow only sends your **voice**, to **your own** AI key or (Bengali and Hindi) to Google's speech service, never what you type. |
 | **2. Choose OnlyFlow as your keyboard** | Tap **Choose keyboard** and pick "OnlyFlow". | Makes OnlyFlow the keyboard in use. You can switch to your other keyboard at any time (see [Troubleshooting](#troubleshooting)). |
 | **3. Allow the microphone** | Tap **Allow**. | So the mic button can hear you. It is only used while you dictate or record. |
 | **4. Allow notifications** *(recommended)* | Tap **Allow**. | Android needs a notice while a recording runs. It has **Pause, Save and Delete** buttons. |
@@ -201,8 +201,8 @@ OnlyFlow is a full keyboard too:
 - **Learns your words:** correct a word after dictating and OnlyFlow remembers it next time (**Settings → Dictionary**).
 - **Voice commands** for summaries, bullet points, emails and prompts, plus your own commands.
 - **Several AI keys** with automatic switching when one fails or runs out.
-- **Works offline:** with no internet, the recording is saved and turned into text automatically when you are back
-  online.
+- **No internet?** The recording is saved and turned into text automatically when you are back online. (Dictation itself
+  needs the internet.)
 
 ### Keyboard
 - **Smart suggestions, Gboard-style:** completes words from a 46,000-word English list, predicts the **next word**, fixes
@@ -243,8 +243,10 @@ suggestions work for English, Hinglish and Banglish.
 
 ## Privacy and safety
 
-- **Your voice goes only to the AI provider whose key you added**, and only while you dictate or record. There is no
-  OnlyFlow server that receives your voice or your text.
+- **Where your voice goes**, only while you dictate or record: to the AI provider whose key you added and, for **Bengali and
+  Hindi dictation on Android 13 or newer, to Google's speech service on your phone** (it spells these languages far better).
+  You can switch Google off in **Settings → Language & voice → Google speech for Bengali and Hindi**; it is never used in
+  payment apps and secret boxes. There is no OnlyFlow server that receives your voice or your text.
 - **What you type is never sent anywhere.** Suggestions and learning happen on your phone.
 - **Your API keys stay on your phone** and are never included in backups.
 - **Audio is deleted** as soon as its text is made.
@@ -311,7 +313,7 @@ Xiaomi, Oppo, Realme or Samsung also turn OnlyFlow on in the **Autostart / Backg
 <summary><b>Android says the keyboard "may be able to collect all the text you type"</b></summary>
 
 Android shows this same warning for **every** keyboard you add. OnlyFlow does not send what you type anywhere. Only your
-voice goes to your own AI key, and only while you dictate.
+voice is sent, and only while you dictate: to your own AI key, or for Bengali and Hindi to Google's speech service.
 </details>
 
 <details>
@@ -346,6 +348,7 @@ different source before, uninstall that copy first.
 
 | Version | What changed |
 |---|---|
+| **1.6.0** | **Bengali and Hindi come out right**, also without the AI: Google's speech service on the phone writes them (Android 13+, can be switched off). Only the languages you chose are used, so English no longer turns into another language. Text is there about a second after Stop. Better Hinglish spelling, grammar, commas and question marks; short texts are finished on the phone, AI cleanup can be switched off; own-photo theme; as many AI keys as you like; clearer Recording Mode notes. |
 | **1.3.0** | Keyboard features: smart Gboard-style suggestions, Bengali and Hindi layouts, themes and accent colours, 3 heights, haptics, one-handed mode, gear quick menu, reorderable top bar, Clipboard (100 items, pinning) and Dictionary shortcuts, Undo / Insert again, automatic punctuation switch, Backup & restore. |
 | **1.2.0** | **OnlyFlow became a keyboard.** The floating logo and the accessibility service were removed, so payment apps no longer complain. New five-step setup guide. Recording Mode starts from the keyboard, with a Pause / Save / Delete notification. |
 | 1.0.x – 1.1.0 | The original floating-logo version: tap the logo next to a text box and speak. |
