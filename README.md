@@ -177,12 +177,12 @@ You need at least one key that **hears speech**. The others are used for clean-u
 
 1. Tap any text box: a chat, an email, a note, a search bar… The OnlyFlow keyboard opens.
 2. Tap **🎤 Tap to speak** and talk normally. The moving bars show that OnlyFlow hears you.
-3. Tap **Stop**. **The whole text appears at once**, cleaned up and punctuated, usually in about a second.
+3. Tap **Stop** (the red button with the timer). **The whole text appears at once**, cleaned up and punctuated, usually in about a second.
 
 | Button | What it does |
 |---|---|
-| **Stop** | Finishes and types your text. |
-| **Close** | Throws this dictation away. Nothing is typed. |
+| **Stop** (red, with the timer) | Finishes and types your text. |
+| **Close** (✕) | Throws this dictation away. Nothing is typed. |
 | **Retry** | Appears if no AI key answered. Your recording is kept, so you do not have to speak again. |
 | **Undo** | Shown after a dictation. Takes the text out again. |
 | **Insert again** | Types the last dictation once more. Long-press **Tap to speak** to bring this strip back. |
@@ -217,7 +217,8 @@ For classes, meetings, calls, YouTube videos or your own long thoughts:
 1. Tap the **⏺ record** button on the keyboard, or **Start recording** on the OnlyFlow home screen.
 2. Choose the sound sources in **Settings → Recording Mode**:
    - **My own voice** (microphone),
-   - **Phone internal audio** (YouTube, classes, videos; Android asks "Start recording?" each time, tap **Start now**),
+   - **Phone internal audio** (YouTube, classes, videos; Android asks for permission each time: tap
+     **Start now** or **Share screen**. OnlyFlow records only the sound, never the screen),
    - **Speaker audio through the microphone** (for apps that block internal audio, like most calling apps).
 3. A notification shows the timer with **Pause, Save and Delete**. There is no time limit.
 4. Tap **Save**. OnlyFlow makes:
